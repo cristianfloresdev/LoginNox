@@ -44,7 +44,7 @@ public class NoxDecisionEngine
         // DESAFÍO
         // =========================
         //Acceso con incertidumbre:
-        //Se permite continuar pero con verificacion adicional
+        //Se permite continuar pero con verificación adicional
         if (nivel == NivelConfianza.MEDIA)
         {
             return DecisionAcceso.DESAFIO;
